@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SQLite 数据库（本地数据，不入库）
+data/*.db
+data/*.db-journal
+
+# 环境变量 / 编辑器
+.env
+.idea/
+.vscode/
+.DS_Store
+
+.pytest_cache/

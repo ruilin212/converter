@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>换算小工具 - 货币 / 长度 / 重量 / 温度 / 面积 / 体积 / 速度 / 数据量</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>换算小工具</h1>
+<p class="sub">货币 / 长度 / 重量 / 温度 / 面积 / 体积 / 速度 / 数据量换算，后端 Flask + SQLite，带历史记录和收藏。</p>
+
+<div class="tabs" id="tabs" role="tablist"></div>
+
+<div class="card">
+  <h2 id="panelTitle">货币换算</h2>
+  <div class="row">
+    <input type="number" id="amount" value="100" min="0" step="any" placeholder="数值">
+    <select id="fromUnit"></select>
+    <button class="swap" id="swapBtn" title="交换单位">⇄</button>
+    <select id="toUnit"></select>
+    <button class="swap" id="favBtn" title="收藏这个换算组合">☆ 收藏</button>
+  </div>
+  <div class="result" id="result">—</div>
+  <div class="detail" id="detail"></div>
+  <div class="rate-row" id="rateRow" hidden>
+    <div id="rateStatus">正在获取汇率…</div>
+    <label>手动汇率：1 <span id="manualBase">CNY</span> =
+      <input type="number" id="manualRate" step="any" placeholder="例如 0.14"> <span id="manualTarget">USD</span>
+      <button class="swap" id="applyRate">使用手动汇率</button>
+      <button class="swap" id="fetchRate">重新获取在线汇率</button>
+    </label>
+    <div class="note">汇率来自 exchangerate-api.com 的免费接口，后端缓存 1 小时。页面会明确显示汇率日期和来源；过期缓存会标注“过期”，不会把过期数字冒充实时牌价。涉及付款请以银行实际牌价为准。</div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>⭐ 我的收藏</h2>
+  <div id="favorites">暂无收藏。点上方“☆ 收藏”可收藏当前换算组合。</div>
+</div>
+
+<div class="card">
+  <h2>📊 使用统计</h2>
+  <div id="stats">—</div>
+</div>
+
+<div class="card">
+  <h2>🕘 换算历史</h2>
+  <div class="row">
+    <button class="swap" id="refreshHistory">刷新</button>
+    <button class="swap" id="clearHistory">清空历史</button>
+  </div>
+  <div id="history">—</div>
+</div>
+
+<p class="note">说明：货币汇率会随市场波动，本工具不保证汇率实时准确；长度、重量、温度、面积、体积、速度、数据量换算为固定换算关系。换算历史和收藏保存在服务器 SQLite 数据库中。</p>
+<footer>作者 Terry · X：<a href="https://x.com/skyxxzam" target="_blank" rel="noopener">@skyxxzam</a> · skyxxzam@gmail.com</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; color: #222; background: #fafafa; }
+h1 { font-size: 24px; margin: 0 0 4px; }
+p.sub { color: #666; margin: 0 0 24px; }
+.card { background: #fff; border: 1px solid #e5e5e5; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+.card h2 { font-size: 18px; margin: 0 0 12px; }
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.tabs button { background: #fff; color: #2563eb; border: 1px solid #2563eb; border-radius: 999px; padding: 8px 16px; font-size: 14px; cursor: pointer; }
+.tabs button.active { background: #2563eb; color: #fff; }
+.panel { display: none; }
+.panel.active { display: block; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 12px; }
+label { font-size: 14px; color: #444; }
+input, select { padding: 10px 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 16px; }
+input[type="number"] { width: 180px; }
+.swap { background: #eef4ff; color: #2563eb; border: 1px solid #2563eb; border-radius: 8px; padding: 10px 14px; font-size: 14px; cursor: pointer; }
+.result { font-size: 22px; font-weight: bold; margin: 12px 0 4px; word-break: break-all; }
+.detail { font-size: 14px; color: #666; line-height: 1.7; }
+.note { font-size: 13px; color: #888; line-height: 1.6; }
+.rate-row { background: #f6f8fa; border: 1px solid #eee; border-radius: 8px; padding: 12px; margin-top: 12px; font-size: 14px; line-height: 1.8; }
+.rate-row input { width: 110px; padding: 6px 8px; font-size: 14px; }
+.ok { color: #16a34a; }
+.warn { color: #d97706; }
+footer { text-align: center; color: #999; font-size: 13px; margin-top: 32px; }
+footer a { color: #2563eb; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #eee; }
+.bar { height: 18px; background: #2563eb; border-radius: 4px; min-width: 2px; }
+.stat-row { display: flex; align-items: center; gap: 8px; margin: 6px 0; font-size: 14px; }
+.stat-row .label { width: 90px; color: #444; }
+.small-btn { background: #fff; color: #666; border: 1px solid #ccc; border-radius: 6px; padding: 4px 10px; font-size: 13px; cursor: pointer; }
+.fav-chip { display: inline-block; background: #eef4ff; border: 1px solid #2563eb; color: #2563eb; border-radius: 999px; padding: 4px 10px; margin: 2px 4px 2px 0; font-size: 13px; cursor: pointer; }
